@@ -1,0 +1,6 @@
+{
+  "name": "Builder",
+  "description": "منصة احترافية لتصميم وبناء تطبيقات وأدوات 2D تفاعلية بالذكاء الاصطناعي مع دعم الصور والأصوات وتصدير حزمة ويب جاهزة للنشر على GitHub و Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
